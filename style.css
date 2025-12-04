@@ -1,0 +1,187 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+.container {
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #1c8965;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    font-family: sans-serif;
+}
+h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+
+#todo-list{
+    margin-top: 20px;
+}
+
+.add-container{
+    display: flex;
+    margin-top: 20px;
+    gap: 12px;
+}
+
+#input-text{
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #1fbec9;
+    border-radius: 6px;
+    color: #333;
+   
+}
+
+#input-text:focus{
+    outline: none;
+    border-color: #0d8f95;
+}
+#add-btn{
+    padding: 10px 15px;
+    background-color: #0d8f95;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#add-btn:hover{
+    background-color: #0b6f73;
+}
+
+
+.todo{
+    margin-bottom: 8px;
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.leftside{
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 600px;
+  border-radius: 8px;
+  margin: 25px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+h1 {
+  text-align: center;
+  color: dodgerblue;
+}
+
+#todo-list {
+  margin-top: 20px;
+}
+
+.add-container {
+  margin-top: 20px;
+  display: flex;
+
+  gap: 12px;
+}
+
+#input-text {
+  flex-grow: 1;
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid dodgerblue;
+  color: #333;
+}
+
+#input-text:focus {
+  outline: 0;
+}
+
+#add-btn {
+  border-radius: 5px;
+  border: none;
+  background-color: dodgerblue;
+  color: #fff;
+  font-size: 18px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.delete-btn {
+  border-radius: 5px;
+  border: none;
+  background-color: red;
+  color: #fff;
+  font-size: 18px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+#add-btn:hover {
+  background-color: blueviolet;
+}
+
+.todo {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftSide {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
